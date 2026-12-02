@@ -14,7 +14,7 @@ export function getSortedPostsData(options: GetPostsOptions = {}): Omit<PostData
   if (!fs.existsSync(postsDirectory)) {
     return [];
   }
-  const fileNames = fs.readdirSync(postsDirectory);
+  const fileNames = fs.readdirSync(postsDirectory).filter(fileName => !options.preview || !fileName.startsWith('DRAFT-'));
   const allPostsData = fileNames.map(fileName => {
     const fullPath = path.join(postsDirectory, fileName);
     const fileContents = fs.readFileSync(fullPath, 'utf8');
@@ -59,7 +59,7 @@ export function getPostBySlug(slug: string, options: GetPostsOptions = {}): Post
   if (!fs.existsSync(postsDirectory)) {
     return null;
   }
-  const fileNames = fs.readdirSync(postsDirectory);
+  const fileNames = fs.readdirSync(postsDirectory).filter(fileName => !options.preview || !fileName.startsWith('DRAFT-'));
   
   let foundPost: PostData | null = null;
 

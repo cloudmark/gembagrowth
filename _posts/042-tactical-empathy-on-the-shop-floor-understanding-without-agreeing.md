@@ -53,7 +53,7 @@ But people do not operate purely on logic. They operate through a mixture of log
 
 Before people engage with your solution, they often want confidence that you understand their problem.
 
-This is where Chris Voss's concept of **tactical empathy** becomes so powerful. **Never Split the Difference** describes tactical empathy as recognising and vocalising another person's perspective without necessarily agreeing with it.
+This is where Chris Voss's concept of **tactical empathy** becomes so powerful. Voss describes tactical empathy as recognising and vocalising another person's perspective without necessarily agreeing with it
 
 The distinction is critical. Understanding somebody's concern is not the same as agreeing with it.
 

@@ -1,4 +1,4 @@
-# Hi, I'm Matthew
+Hi, I'm Matthew
 
 I’m passionate about exploring how leaders and teams grow through practical, human-centered improvement.
 
