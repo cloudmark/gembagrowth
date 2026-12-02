@@ -1,6 +1,6 @@
 ---
 title: 'Reading the Room: What Your Team Isn''t Saying'
-slug: '049-reading-the-room-what-your-team-isn-t-saying'
+slug: 'read-the-room'
 date: '2027-07-05'
 excerpt: 'One of the most common mistakes managers make is believing that communication is primarily about words.'
 coverImage: ''

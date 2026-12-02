@@ -1,6 +1,6 @@
 ---
 title: 'Why the Best Solutions Rarely Sit in the Middle'
-slug: '046-why-the-best-solutions-rarely-sit-in-the-middle'
+slug: 'best-solutions-arent-middle'
 date: '2027-05-24'
 excerpt: 'Two people need a lemon.'
 coverImage: ''

@@ -1,6 +1,6 @@
 ---
 title: 'The Power of Labelling: A Leadership Lesson I Learned the Hard Way'
-slug: '043-the-power-of-labelling-a-leadership-lesson-i-learned-the-hard-way'
+slug: 'leadership-labelling'
 date: '2027-03-29'
 excerpt: 'One of the biggest surprises in my leadership journey has been discovering how often emotions drive behaviour.'
 coverImage: ''

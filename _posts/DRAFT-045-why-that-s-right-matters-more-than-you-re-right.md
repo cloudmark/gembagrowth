@@ -1,6 +1,6 @@
 ---
 title: 'Why "That''s Right" Matters More Than "You''re Right"'
-slug: '045-why-that-s-right-matters-more-than-you-re-right'
+slug: 'thats-right-vs-youre-right'
 date: '2027-04-26'
 excerpt: 'Not long ago, I found myself in a conversation that many will recognise.'
 coverImage: ''

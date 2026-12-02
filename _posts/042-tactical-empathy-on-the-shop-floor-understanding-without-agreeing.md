@@ -1,9 +1,9 @@
 ---
 title: 'Tactical Empathy on the Shop Floor: Understanding Without Agreeing'
-slug: '042-tactical-empathy-on-the-shop-floor-understanding-without-agreeing'
+slug: 'tactical-empathy'
 date: '2027-03-15'
 excerpt: 'One of the biggest misconceptions in leadership is the belief that empathy makes managers soft.'
-coverImage: ''
+coverImage: '/042TacticalEmpathy.png'
 author: 'Matthew Galea'
 tags: []
 published: false

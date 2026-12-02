@@ -1,9 +1,9 @@
 ---
 title: 'Slow Down to Speed Up: A Lesson I Learned at the Piano'
-slug: '041-slow-down-to-speed-up-a-lesson-i-learned-at-the-piano'
+slug: 'slow-down-to-speed-up'
 date: '2027-03-01'
 excerpt: 'For most of my younger years, I studied piano. Fourteen years of scales, arpeggios, sight reading, examinations, and countless hours of practice. Looking back, I realise that some of the most important lessons I learn...'
-coverImage: ''
+coverImage: '/041SlowDown.png'
 author: 'Matthew Galea'
 tags: []
 published: false

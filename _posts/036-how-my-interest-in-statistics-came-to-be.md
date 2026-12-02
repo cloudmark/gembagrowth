@@ -1,6 +1,6 @@
 ---
 title: 'How My Interest in Statistics Came to Be'
-slug: '036-how-my-interest-in-statistics-came-to-be'
+slug: 'statistics-journey'
 date: '2026-12-21'
 excerpt: 'I failed mathematics and statistics at university. Later, the right context helped me see how statistical thinking makes sense of variation and uncertainty in everyday decisions.'
 coverImage: '/036.png'

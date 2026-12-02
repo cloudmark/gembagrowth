@@ -1,6 +1,6 @@
 ---
 title: 'Different People Need Different Approaches: Why Great Leaders Adapt Their Style'
-slug: '050-different-people-need-different-approaches-why-great-leaders-adapt-their-style'
+slug: 'adapt-leadership-style'
 date: '2027-07-19'
 excerpt: 'One of the quickest ways for a manager to become ineffective is to assume that everyone is motivated by the same things.'
 coverImage: ''

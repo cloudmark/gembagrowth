@@ -1,6 +1,6 @@
 ---
 title: 'The Illusion of Knowing: Leadership and the Danger of “What You See Is All There Is”'
-slug: '038-the-illusion-of-knowing-leadership-and-the-danger-of-what-you-see-is-all-there-is'
+slug: 'illusion-of-knowing'
 date: '2027-01-18'
 excerpt: 'Leaders often have to decide with incomplete information. A reflection on Kahneman’s “What You See Is All There Is” and practical ways to separate confidence from evidence.'
 coverImage: '/038.png'

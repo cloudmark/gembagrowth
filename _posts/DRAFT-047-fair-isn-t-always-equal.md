@@ -1,6 +1,6 @@
 ---
 title: 'Fair Isn''t Always Equal'
-slug: '047-fair-isn-t-always-equal'
+slug: 'fair-vs-equal'
 date: '2027-06-07'
 excerpt: 'A few years ago, during a town hall discussion, an employee accused me of not being fair.  It was one of the more interesting leadership conversations I''ve had.  My response surprised a few people because I didn''t dis...'
 coverImage: ''

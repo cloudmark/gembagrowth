@@ -1,6 +1,6 @@
 ---
 title: 'Why Average Isn’t Enough: Making Sense of Standard Deviation'
-slug: '037-why-average-isn-t-enough-making-sense-of-standard-deviation'
+slug: 'understanding-standard-deviation'
 date: '2027-01-04'
 excerpt: 'Two processes can share the same average and behave very differently. A practical introduction to standard deviation, what it tells us about variation, and how to use it in manufacturing.'
 coverImage: '/037.png'

@@ -1,6 +1,6 @@
 ---
 title: 'Why I''ve Become Careful with Compromise'
-slug: '046-why-i-ve-become-careful-with-compromise'
+slug: 'rethinking-compromise'
 date: '2027-05-10'
 excerpt: 'One of the earliest leadership lessons I learned sounded sensible at the time: "When people disagree, meet in the middle."'
 coverImage: ''

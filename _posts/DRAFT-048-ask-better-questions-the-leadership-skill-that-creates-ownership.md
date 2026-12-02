@@ -1,6 +1,6 @@
 ---
 title: 'Ask Better Questions: The Leadership Skill That Creates Ownership'
-slug: '048-ask-better-questions-the-leadership-skill-that-creates-ownership'
+slug: 'ask-better-questions'
 date: '2027-06-21'
 excerpt: 'One of the easiest traps for managers to fall into is becoming the team''s chief problem solver.'
 coverImage: ''

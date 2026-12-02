@@ -1,6 +1,6 @@
 ---
 title: 'Negotiation Is Leadership: Why Managers Negotiate More Than They Realise'
-slug: '051-negotiation-is-leadership-why-managers-negotiate-more-than-they-realise'
+slug: 'negotiation-is-leadership'
 date: '2027-08-02'
 excerpt: 'When people hear the word negotiation, they often think of contract discussions, salary reviews, supplier agreements, or high-stakes business deals.'
 coverImage: ''

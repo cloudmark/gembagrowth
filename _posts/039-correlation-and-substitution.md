@@ -1,6 +1,6 @@
 ---
 title: 'Correlation and Substitution'
-slug: '039-correlation-and-substitution'
+slug: 'correlation-and-substitution'
 date: '2027-02-01'
 excerpt: 'Question order can shape the answers we give and the relationships we observe. A reflection on substitution, context, and how leaders can make better decisions.'
 coverImage: '/039.png'

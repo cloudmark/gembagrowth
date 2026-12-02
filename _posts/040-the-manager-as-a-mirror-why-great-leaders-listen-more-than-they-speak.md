@@ -1,6 +1,6 @@
 ---
 title: 'The Manager as a Mirror: Why Great Leaders Listen More Than They Speak'
-slug: '040-the-manager-as-a-mirror-why-great-leaders-listen-more-than-they-speak'
+slug: 'manager-as-mirror'
 date: '2027-02-15'
 excerpt: 'When managers stop rushing to solve every problem, they create room for people to think, build confidence, and take ownership.'
 coverImage: '/040.png'

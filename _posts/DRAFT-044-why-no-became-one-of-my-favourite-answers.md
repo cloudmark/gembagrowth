@@ -1,6 +1,6 @@
 ---
 title: 'Why "No" Became One of My Favourite Answers'
-slug: '044-why-no-became-one-of-my-favourite-answers'
+slug: 'power-of-no'
 date: '2027-04-12'
 excerpt: 'When I first started managing people, I had a fairly simple view of leadership. The manager''s role was to make decisions, communicate them clearly, and ensure the team understood what needed to happen next. If people...'
 coverImage: ''
